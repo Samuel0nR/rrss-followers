@@ -38,7 +38,7 @@ export default function App() {
   }, [results]);
 
   useEffect(() => {
-    document.title = isPrivacy ? "Privacidad — Sin filtros" : isDetail ? "Tu resumen social — Sin filtros" : "Sin filtros — Instagram follower check";
+    document.title = isPrivacy ? "Privacidad — FollowView" : isDetail ? "Tu resumen social — FollowView" : "FollowView — Seguidores de Instagram";
   }, [isDetail, isPrivacy]);
 
   const goHome = () => {

@@ -1,4 +1,4 @@
-import { Orbit, ArrowDownRight } from "lucide-react";
+import { ArrowDownRight } from "lucide-react";
 
 type Props = {
   onOpenHow: () => void;
@@ -7,12 +7,12 @@ type Props = {
 export const Navbar = ({ onOpenHow }: Props) => {
   return (
     <nav className="topbar" aria-label="Navegación principal">
-      <a className="mark" href="#top" aria-label="Inicio">
+      <a className="mark" href="/" aria-label="FollowView, inicio">
         <span className="mark-symbol">
-          <Orbit size={19} strokeWidth={2.2} />
+          <img src="/favicon.svg" alt="" width="31" height="31" />
         </span>
         <span className="mark-word">
-          SOCIAL<span>/</span>CHECK
+          Follow<span>View</span>
         </span>
       </a>
       <div className="topbar-right">

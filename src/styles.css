@@ -88,19 +88,20 @@ button {
   color: var(--bg);
   background: var(--clay);
   border-radius: 9px;
-  transform: rotate(-8deg);
+  transform: none;
 }
-.mark-symbol svg {
-  transform: rotate(8deg);
+.mark-symbol img {
+  display: block;
+  width: 100%;
+  height: 100%;
 }
 .mark-word {
-  font-size: 12px;
+  font-size: 18px;
   font-weight: 700;
-  letter-spacing: 0.13em;
+  letter-spacing: -0.045em;
 }
 .mark-word span {
-  color: var(--clay);
-  padding: 0 3px;
+  color: var(--cyan);
 }
 .topbar-right {
   display: flex;
