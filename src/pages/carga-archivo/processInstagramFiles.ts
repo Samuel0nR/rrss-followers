@@ -210,7 +210,7 @@ async function avatarFromFiles(images: File[], files: { name: string; text: stri
 
 function withAvatar(results: SocialResults, avatar: Avatar | undefined): SocialResults {
   if (!avatar || !results.account) return results;
-  const avatarUrl = URL.createObjectURL(new Blob([avatar.bytes], { type: avatar.mime }));
+  const avatarUrl = URL.createObjectURL(new Blob([new Uint8Array(avatar.bytes)], { type: avatar.mime }));
   return { ...results, account: { ...results.account, avatarUrl } };
 }
 
